@@ -1,0 +1,511 @@
+body {
+    background-color: #F7F5F0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #1C1917;
+}
+
+.mainbox {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 30px 16px;
+    box-sizing: border-box;
+}
+
+.login-box {
+    background-color: #FFFFFF;
+    width: 100%;
+    max-width: 440px;
+    border-radius: 22px;
+    border: 1px solid #EBE6DC;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+    padding: 28px 32px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ============================
+   1. Header: Logo, Title & Tag
+   ============================ */
+.first-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.brand-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.heading h2 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 700;
+    color: #1C1917;
+    line-height: 1.1;
+}
+
+.heading p {
+    margin: 2px 0 0 0;
+    font-size: 9.5px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #78716C;
+}
+
+.point {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background-color: #F6EFEB;
+    border: 1px solid #E8DFD4;
+    border-radius: 999px;
+    padding: 4px 10px;
+}
+
+.point .circle {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: #A06839;
+}
+
+.point .point-text {
+    font-size: 11px;
+    font-weight: 700;
+    color: #5C4A3E;
+    letter-spacing: 0.5px;
+}
+
+/* ============================
+   2. Welcome Heading
+   ============================ */
+.second-box {
+    margin: 24px 0 20px 0;
+}
+
+.second-heading {
+    text-align: center;
+}
+
+.second-heading h1 {
+    margin: 0 0 6px 0;
+    font-size: 26px;
+    font-weight: 700;
+    color: #1C1917;
+    letter-spacing: -0.5px;
+}
+
+.second-heading p {
+    margin: 0;
+    font-size: 14px;
+    color: #78716C;
+    line-height: 1.4;
+}
+
+/* ============================
+   3. Inputs & Form Elements
+   ============================ */
+.third-box {
+    width: 100%;
+}
+
+.validation {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.input-group label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    color: #44403C;
+}
+
+.password-label-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.forgot-link {
+    font-size: 12px;
+    color: #A06839;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.forgot-link:hover {
+    text-decoration: underline;
+}
+
+.input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-icon {
+    position: absolute;
+    left: 12px;
+    font-size: 13px;
+    color: #A8A29E;
+    pointer-events: none;
+}
+
+.input-wrapper input {
+    width: 100%;
+    height: 42px;
+    background-color: #FBF9F6;
+    border: 1px solid #E3DDD4;
+    border-radius: 10px;
+    padding: 0 14px 0 36px;
+    font-size: 13.5px;
+    color: #1C1917;
+    box-sizing: border-box;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.input-wrapper input:focus {
+    border-color: #A06839;
+    background-color: #FFFFFF;
+    box-shadow: 0 0 0 3px rgba(160, 104, 57, 0.12);
+}
+
+.input-wrapper input::placeholder {
+    color: #948F89;
+    font-size: 13px;
+}
+
+/* Override autofill styling */
+.input-wrapper input:-webkit-autofill {
+    -webkit-box-shadow: 0 0 0 1000px #FBF9F6 inset !important;
+    -webkit-text-fill-color: #1C1917 !important;
+}
+
+/* Remember me checkbox */
+.remember-row {
+    display: flex;
+    align-items: center;
+    margin-top: -2px;
+}
+
+.checkbox-container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-size: 13px;
+    color: #57534E;
+}
+
+.checkbox-container input[type="checkbox"] {
+    accent-color: #A06839;
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+/* Primary Button */
+.login-button {
+    background-color: #A06839;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 600;
+    height: 44px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: background-color 0.2s;
+    width: 100%;
+    margin-top: 4px;
+}
+
+.login-button:hover {
+    background-color: #8C592E;
+}
+
+/* ============================
+   4. Unified Portal Banner
+   ============================ */
+.fourth-box {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    background-color: #FAF7F2;
+    border: 1px solid #EFE7DA;
+    border-radius: 10px;
+    padding: 10px 14px;
+    margin-top: 16px;
+    box-sizing: border-box;
+}
+
+.portal-icon {
+    font-size: 15px;
+    color: #A06839;
+    line-height: 1.3;
+}
+
+.fourth-box p {
+    margin: 0;
+    font-size: 11.5px;
+    color: #665E55;
+    line-height: 1.45;
+}
+
+.fourth-box strong {
+    color: #292524;
+}
+
+/* ============================
+   5. Divider Line
+   ============================ */
+.fifth-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 20px 0 14px 0;
+}
+
+.divider-line {
+    flex: 1;
+    height: 1px;
+    background-color: #E8E2D8;
+}
+
+.divider-text {
+    font-size: 10px;
+    font-weight: 700;
+    color: #A8A29E;
+    letter-spacing: 0.8px;
+}
+
+/* ============================
+   6. SSO Button & Registration
+   ============================ */
+.google-btn {
+    background-color: #FAF8F5;
+    border: 1px solid #E3DDD4;
+    border-radius: 10px;
+    height: 42px;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #292524;
+    width: 100%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.google-btn:hover {
+    background-color: #F1ECE4;
+    border-color: #D6CEC3;
+}
+
+.google-icon {
+    font-weight: 700;
+    font-family: serif;
+    color: #EA4335;
+}
+
+.sixth-box {
+    text-align: center;
+    margin-top: 18px;
+}
+
+.sixth-box p {
+    margin: 0;
+    font-size: 12.5px;
+    color: #57534E;
+}
+
+.sixth-box a {
+    color: #A06839;
+    font-weight: 600;
+    text-decoration: none;
+    margin-left: 4px;
+}
+
+.sixth-box a:hover {
+    text-decoration: underline;
+}
+
+/* Form Alert Messages */
+.form-alert {
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+    margin-bottom: 4px;
+    font-weight: 500;
+}
+
+.form-alert.error {
+    background-color: #FEF2F2;
+    color: #991B1B;
+    border: 1px solid #FCA5A5;
+}
+
+.form-alert.success {
+    background-color: #F0FDF4;
+    color: #166534;
+    border: 1px solid #86EFAC;
+}
+
+/* Eye Toggle Button */
+.eye-toggle-btn {
+    position: absolute;
+    right: 10px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    color: #8C7E74;
+    padding: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.eye-toggle-btn:hover {
+    color: #1C1917;
+}
+
+/* ============================
+   OTP 2FA Step Styling
+   ============================ */
+.otp-box-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    margin: 8px 0 12px 0;
+}
+
+.otp-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    color: #44403C;
+}
+
+.otp-styled-input {
+    width: 220px;
+    height: 52px;
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: 12px;
+    text-align: center;
+    color: #A06839;
+    background-color: #FAF6F0;
+    border: 2px solid #E5DCD0;
+    border-radius: 12px;
+    outline: none;
+    transition: all 0.2s ease;
+    box-sizing: border-box;
+}
+
+.otp-styled-input:focus {
+    border-color: #A06839;
+    background-color: #FFFFFF;
+    box-shadow: 0 0 0 4px rgba(160, 104, 57, 0.15);
+}
+
+.otp-styled-input::placeholder {
+    color: #D6CBC1;
+    letter-spacing: 8px;
+    font-size: 20px;
+}
+
+.otp-expiry-note {
+    font-size: 11.5px;
+    color: #8C7E74;
+}
+
+.otp-expiry-note strong {
+    color: #A06839;
+}
+
+.otp-action-row {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+.otp-text-btn {
+    background: none;
+    border: none;
+    color: #A06839;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 4px;
+    transition: color 0.2s;
+}
+
+.otp-text-btn:hover {
+    color: #793C15;
+    text-decoration: underline;
+}
+
+.otp-text-btn.back {
+    color: #78716C;
+    font-weight: 500;
+    font-size: 12px;
+}
+
+.otp-text-btn.back:hover {
+    color: #1C1917;
+}
+
+/* ============================
+   7. Trust Footer
+   ============================ */
+.trust-footer {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    margin-top: 22px;
+    padding-top: 14px;
+    border-top: 1px solid #F0ECE4;
+    font-size: 11px;
+    color: #8A847C;
+}

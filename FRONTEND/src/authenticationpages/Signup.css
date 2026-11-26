@@ -1,0 +1,483 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #FFF8F5;
+    color: #1C1917;
+}
+
+.Signup {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 40px 16px;
+    box-sizing: border-box;
+}
+
+.Signup-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 680px;
+    background-color: #FFFFFF;
+    border: 1px solid #E8DFD8;
+    border-radius: 20px;
+    padding: 32px 36px;
+    box-sizing: border-box;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.04);
+}
+
+/* =========================================
+   Header: Logo + Title + Tag + Subtitle
+   ========================================= */
+.logo-heading {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Logo */
+.logo {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+/* Text block to the right of the badge */
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Top line: DriveDesk + PLACEMENT CLOUD */
+.brand-title-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.brand-name {
+    margin: 0;
+    font-size: 19px;
+    font-weight: 800;
+    color: #111827;
+    line-height: 1.2;
+}
+
+/* Peach pill badge */
+.placement-pill {
+    background-color: #FEE8D6;
+    color: #9C4B18;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.6px;
+    padding: 3px 8px;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    line-height: 1;
+}
+
+/* Bottom line: Campus Recruitment & Interview Orchestration */
+.brand-tagline {
+    margin: 3px 0 0 0;
+    font-size: 12px;
+    color: #556274;
+    font-weight: 500;
+    line-height: 1.3;
+}
+
+.Second-box {
+    display: inline-flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: fit-content;
+    padding: 6px 14px;
+    margin-top: 18px;
+    color: #533725;
+    background-color: #F8EFE9;
+    border-radius: 999px;
+}
+
+.Second-box h3 {
+    margin: 0;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    display: flex;
+    align-items: center;
+}
+
+.dot {
+    display: inline-block;
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background-color: #8D471C;
+    margin: 0 8px;
+    vertical-align: middle;
+}
+
+.heading {
+    margin-top: 16px;
+    text-align: center;
+}
+
+.heading h1 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 700;
+    color: #111827;
+}
+
+/* Subtitle description */
+.matter {
+    margin-top: 6px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.matter p {
+    margin: 0;
+    font-size: 13px;
+    color: #6B7280;
+    line-height: 1.45;
+}
+
+.signup-form {
+    width: 100%;
+}
+
+.form-alert {
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+    margin-bottom: 16px;
+    font-weight: 500;
+}
+
+.form-alert.error {
+    background-color: #FEF2F2;
+    color: #991B1B;
+    border: 1px solid #FCA5A5;
+}
+
+.form-alert.success {
+    background-color: #F0FDF4;
+    color: #166534;
+    border: 1px solid #86EFAC;
+}
+
+/* =========================================
+   Two-Column Form Rows
+   ========================================= */
+.form-row {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    gap: 20px;
+    margin-bottom: 16px;
+    box-sizing: border-box;
+}
+
+.form-col {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.form-label-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+}
+
+.form-col label {
+    color: #261F1A;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.sub-label {
+    color: #8C7E74;
+    font-size: 11.5px;
+}
+
+.security-badge {
+    color: #6B7280;
+    font-size: 11px;
+}
+
+.security-badge strong {
+    color: #8D471C;
+}
+
+/* Unified Inputs Styling */
+.form-col input,
+.form-col select,
+#fullname,
+#rollnumber,
+#email,
+#branch,
+#password,
+#confirmPassword,
+#name,
+#roll,
+#create-pass,
+#confirm-pass {
+    width: 100%;
+    height: 38px;
+    border-radius: 10px;
+    background-color: #FEF1EB;
+    border: 1px solid #FEF1EB;
+    color: #261F1A;
+    padding: 0 12px;
+    box-sizing: border-box;
+    outline: none;
+    font-size: 13.5px;
+    transition: border-color 0.2s, background-color 0.2s;
+}
+
+.form-col input:focus,
+.form-col select:focus,
+#fullname:focus,
+#rollnumber:focus,
+#email:focus,
+#branch:focus,
+#password:focus,
+#confirmPassword:focus {
+    border-color: #8D471C;
+    background-color: #FFF8F5;
+}
+
+.form-col input::placeholder,
+#fullname::placeholder,
+#rollnumber::placeholder,
+#email::placeholder,
+#password::placeholder,
+#confirmPassword::placeholder {
+    color: #A3968C;
+}
+
+.form-col input:-webkit-autofill {
+    -webkit-box-shadow: 0 0 0 1000px #FEF1EB inset !important;
+    -webkit-text-fill-color: #261F1A !important;
+}
+
+.helper-text {
+    margin: 5px 0 0 0;
+    font-size: 11px;
+    color: #8C7E74;
+    line-height: 1.3;
+}
+
+/* =========================================
+   Graduation Batch Cohort
+   ========================================= */
+.batch {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #FEF1EB;
+    width: 100%;
+    border-radius: 16px;
+    padding: 18px;
+    margin-bottom: 18px;
+    box-sizing: border-box;
+}
+
+.first-line h4 {
+    margin: 0;
+    font-size: 12.5px;
+    font-weight: 800;
+    color: #261F1A;
+    letter-spacing: 0.5px;
+}
+
+.Second-line p {
+    margin: 4px 0 12px 0;
+    font-size: 12px;
+    color: #786D66;
+    text-align: center;
+}
+
+.years {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    justify-content: center;
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+/* Default unselected year button */
+.year-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    max-width: 90px;
+    height: 36px;
+    border-radius: 10px;
+    border: 1px solid #E5D5CB;
+    background-color: #FFFFFF;
+    color: #786D66;
+    font-size: 13.5px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.year-btn:hover {
+    border-color: #8D471C;
+}
+
+/* Active / Selected year button */
+.year-btn.active {
+    background-color: #8D471C;
+    color: #FFFFFF;
+    border-color: #8D471C;
+    box-shadow: 0 2px 8px rgba(141, 71, 28, 0.25);
+}
+
+/* Password Strength Meter */
+.strength-meter {
+    display: flex;
+    gap: 5px;
+    margin-top: 6px;
+}
+
+.strength-meter .bar {
+    height: 3px;
+    flex: 1;
+    border-radius: 2px;
+    background-color: #E8DDD5;
+}
+
+.strength-meter .bar.filled {
+    background-color: #8D471C;
+}
+
+/* =========================================
+   Terms and Conditions
+   ========================================= */
+.terms-row {
+    width: 100%;
+    margin-top: 6px;
+    margin-bottom: 18px;
+}
+
+.terms-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    cursor: pointer;
+    font-size: 12px;
+    color: #554D47;
+    line-height: 1.45;
+}
+
+.terms-label input[type="checkbox"] {
+    accent-color: #8D471C;
+    width: 16px;
+    height: 16px;
+    margin-top: 1px;
+    cursor: pointer;
+}
+
+.terms-label strong {
+    color: #261F1A;
+}
+
+/* =========================================
+   Complete Registration Button
+   ========================================= */
+.signup-submit-btn {
+    width: 100%;
+    height: 46px;
+    background-color: #8D471C;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 12px;
+    font-size: 14.5px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    box-shadow: 0 4px 12px rgba(141, 71, 28, 0.25);
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.signup-submit-btn:hover {
+    background-color: #793C15;
+}
+
+.signup-submit-btn:active {
+    transform: scale(0.99);
+}
+
+/* =========================================
+   Already Registered Link
+   ========================================= */
+.already-registered {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.login-subtitle {
+    margin: 0;
+    font-size: 12px;
+    color: #8C7E74;
+}
+
+.login-link-row {
+    margin: 4px 0 0 0;
+    font-size: 12.5px;
+    color: #554D47;
+}
+
+.login-link-row a {
+    color: #8D471C;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.login-link-row a:hover {
+    text-decoration: underline;
+}
+
+/* =========================================
+   Bottom Trust Footer
+   ========================================= */
+.trust-badges {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    width: 100%;
+    margin-top: 26px;
+    padding-top: 16px;
+    border-top: 1px solid #F0E8E2;
+    font-size: 11px;
+    color: #8C7E74;
+}
