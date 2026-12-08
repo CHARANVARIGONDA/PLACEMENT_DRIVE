@@ -2,9 +2,17 @@ import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import "./login.css";
 import logo from "../assets/logo.png";
+import { useAuth } from "../context/AuthContext.jsx";
 
 export default function Login() {
     const navigate = useNavigate();
+    const { login } = useAuth();
+
+    const getRoleHome = (role) => {
+        if (role === "admin") return "/admin";
+        if (role === "coordinator") return "/coordinator";
+        return "/dashboard";
+    };
 
     // Step state: "login" or "otp"
     const [step, setStep] = useState("login");
@@ -60,9 +68,9 @@ export default function Login() {
                 setSuccessMsg(`A 6-digit verification code has been sent to ${email.trim()}`);
             } else if (data.user) {
                 // Direct login fallback
-                localStorage.setItem("user", JSON.stringify(data.user));
+                login(data.user);
                 setSuccessMsg("Login successful! Redirecting...");
-                setTimeout(() => navigate("/dashboard"), 1000);
+                setTimeout(() => navigate(getRoleHome(data.user.role)), 1000);
             }
 
         } catch (err) {
@@ -106,13 +114,13 @@ export default function Login() {
 
             setSuccessMsg("Code verified! Redirecting to your dashboard...");
 
-            // Store user details in localStorage
+            // Store user details in AuthContext + localStorage
             if (data.user) {
-                localStorage.setItem("user", JSON.stringify(data.user));
+                login(data.user);
             }
 
             setTimeout(() => {
-                navigate("/dashboard");
+                navigate(getRoleHome(data.user?.role));
             }, 1000);
 
         } catch (err) {
