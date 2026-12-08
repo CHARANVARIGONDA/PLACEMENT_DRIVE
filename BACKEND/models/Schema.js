@@ -31,6 +31,13 @@ const userSchema = new mongoose.Schema({
     branch: {
         type: String,
         required: true
+    },
+    resume: {
+        filename: String,
+        storedName: String,
+        size: Number,
+        fileUrl: String,
+        updatedAt: Date
     }
 }, { timestamps: true });
 module.exports = mongoose.model("User", userSchema);

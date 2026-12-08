@@ -17,6 +17,13 @@ const errorMiddleware = (err, req, res, next) => {
         });
     }
 
+    // Multer file size limit error
+    if (err.code === "LIMIT_FILE_SIZE") {
+        return res.status(400).json({
+            message: "File size must be under 2 MB."
+        });
+    }
+
     // Default general server error
     const statusCode = err.statusCode || 500;
     return res.status(statusCode).json({

@@ -74,6 +74,16 @@
     cursor: pointer;
 }
 
+.component-item.active {
+    color: #1C1917;
+    font-weight: 700;
+}
+
+.component-item.active::before {
+    content: "• ";
+    color: #A06839;
+}
+
 /* Profile Icon on the Right */
 .third-box {
     display: flex;
